@@ -154,9 +154,10 @@
     "id" : "advent-2026",
     "pointsPerDoor" : 0,
     "ratingCategories" : [
-      "Geschmack",
-      "Schärfe",
-      "Gesamt"
+      "Lecker",
+      "Besonderheit",
+      "Wiederkaufwert",
+      "Spicy"
     ],
     "start" : "2026-12-01",
     "title" : "Noodle-Adventskalender"
