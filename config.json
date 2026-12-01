@@ -153,6 +153,11 @@
     "end" : "2026-12-31",
     "id" : "advent-2026",
     "pointsPerDoor" : 0,
+    "ratingCategories" : [
+      "Geschmack",
+      "Schärfe",
+      "Gesamt"
+    ],
     "start" : "2026-12-01",
     "title" : "Noodle-Adventskalender"
   },
