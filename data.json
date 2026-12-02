@@ -3110,7 +3110,7 @@
       "emoji" : "🌚",
       "id" : "shop-018",
       "imageUrl" : "https:\/\/raw.githubusercontent.com\/johaennes111\/lilly-endgame-data\/main\/adventn-pic2.png",
-      "isComingSoon" : true,
+      "isComingSoon" : null,
       "isRecommended" : null,
       "isWeeklyDeal" : null,
       "maxRedemptions" : 3,
